@@ -1,0 +1,169 @@
+{
+  "bank_information": {
+    "bank_name": "<Branch Name>",
+    "bank_address": "231 Valley Farms Street Santa Monica, CA",
+    "bank_phone": null,
+    "bank_website": "bickslowbank@domain.com"
+  },
+  "account_holder": {
+    "name": "Bit Manufacturing Ltd",
+    "address": "2450 Courage St, STE 108 Brownsville, TX 78521",
+    "phone": null,
+    "email": null
+  },
+  "account_details": {
+    "account_number": "111-234-567-890",
+    "account_type": null,
+    "routing_number": null,
+    "sort_code": null
+  },
+  "statement_period": {
+    "start_date": "mm/dd/yyyy",
+    "end_date": "mm/dd/yyyy",
+    "statement_date": "mm/dd/yyyy"
+  },
+  "balance_information": {
+    "opening_balance": "8313.3",
+    "closing_balance": "5799.640000000001",
+    "available_balance": null,
+    "currency": null
+  },
+  "transactions": [
+    {
+      "date": "mm/dd/yyyy",
+      "description": "Amazon",
+      "amount": "132.30",
+      "balance_after_transaction": "8180.999999999999",
+      "transaction_type": "Fast Payment",
+      "reference_number": null
+    },
+    {
+      "date": "mm/dd/yyyy",
+      "description": "eBAY Trading Co.",
+      "amount": "515.22",
+      "balance_after_transaction": "7665.779999999999",
+      "transaction_type": "BACS",
+      "reference_number": null
+    },
+    {
+      "date": "mm/dd/yyyy",
+      "description": "Morrisons Petrol",
+      "amount": "80.00",
+      "balance_after_transaction": "7585.779999999999",
+      "transaction_type": "Fast Payment",
+      "reference_number": null
+    },
+    {
+      "date": "mm/dd/yyyy",
+      "description": "Business Loan",
+      "amount": "20000",
+      "balance_after_transaction": "27585.78",
+      "transaction_type": "BACS",
+      "reference_number": null
+    },
+    {
+      "date": "mm/dd/yyyy",
+      "description": "Jumes White Media",
+      "amount": "2416.85",
+      "balance_after_transaction": "25168.93",
+      "transaction_type": "BACS",
+      "reference_number": null
+    },
+    {
+      "date": "mm/dd/yyyy",
+      "description": "ATM High Street",
+      "amount": "100",
+      "balance_after_transaction": "25068.93",
+      "transaction_type": "Fast Payment",
+      "reference_number": null
+    },
+    {
+      "date": "mm/dd/yyyy",
+      "description": "Accorn Advertising Studios",
+      "amount": "150",
+      "balance_after_transaction": "24918.93",
+      "transaction_type": "BACS",
+      "reference_number": null
+    },
+    {
+      "date": "mm/dd/yyyy",
+      "description": "Marriott Hotels",
+      "amount": "177",
+      "balance_after_transaction": "24741.93",
+      "transaction_type": "Fast Payment",
+      "reference_number": null
+    },
+    {
+      "date": "mm/dd/yyyy",
+      "description": "Abelio Scotrail Ltd",
+      "amount": "122.22",
+      "balance_after_transaction": "24619.71",
+      "transaction_type": "Fast Payment",
+      "reference_number": null
+    },
+    {
+      "date": "mm/dd/yyyy",
+      "description": "Cheque 000234",
+      "amount": "1200",
+      "balance_after_transaction": "23419.71",
+      "transaction_type": "Fast Payment",
+      "reference_number": null
+    },
+    {
+      "date": "mm/dd/yyyy",
+      "description": "Interest Paid",
+      "amount": "9.33",
+      "balance_after_transaction": "23429.04",
+      "transaction_type": "Int. Bank",
+      "reference_number": null
+    },
+    {
+      "date": "mm/dd/yyyy",
+      "description": "OVO Energy",
+      "amount": "270",
+      "balance_after_transaction": "23159.04",
+      "transaction_type": "DD",
+      "reference_number": null
+    },
+    {
+      "date": "mm/dd/yyyy",
+      "description": "Toyota Online",
+      "amount": "10525.40",
+      "balance_after_transaction": "12633.640000000001",
+      "transaction_type": "BACS",
+      "reference_number": null
+    },
+    {
+      "date": "mm/dd/yyyy",
+      "description": "HMRC",
+      "amount": "1000",
+      "balance_after_transaction": "11633.640000000001",
+      "transaction_type": "BACS",
+      "reference_number": null
+    },
+    {
+      "date": "mm/dd/yyyy",
+      "description": "OVLA",
+      "amount": "280",
+      "balance_after_transaction": "11353.640000000001",
+      "transaction_type": "DD",
+      "reference_number": null
+    },
+    {
+      "date": "mm/dd/yyyy",
+      "description": "Michael Kor Salary",
+      "amount": "1554",
+      "balance_after_transaction": "9799.640000000001",
+      "transaction_type": "EBP",
+      "reference_number": null
+    },
+    {
+      "date": "mm/dd/yyyy",
+      "description": "BOS Mastercard",
+      "amount": "4000",
+      "balance_after_transaction": "5799.640000000001",
+      "transaction_type": "DD",
+      "reference_number": null
+    }
+  ]
+}
